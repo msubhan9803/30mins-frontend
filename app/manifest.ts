@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Naman Barkiya Portfolio",
-    short_name: "Naman's Portfolio",
+    name: "Mohammad Subhan's Portfolio",
+    short_name: "Subhan's Portfolio",
     description:
-      "Naman Barkiya's modern developer portfolio built with Next.js - available as an open-source template",
+      "Mohammad Subhan's Fullstack Developer | Javascript | Typescript | React Js | Next Js | Node Js | Express Js | Nest Js | MERN | Graphql | RabbitMQ",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

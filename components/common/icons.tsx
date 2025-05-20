@@ -32,6 +32,9 @@ import {
   X,
   Zap,
 } from "lucide-react";
+import { SiPostgresql, SiUpwork } from "react-icons/si";
+import { SiMinutemailer } from "react-icons/si";
+import { TbBrandFiverr } from "react-icons/tb";
 import { AiFillStar } from "react-icons/ai";
 import { BiLaugh, BiSolidUser } from "react-icons/bi";
 import { BsInfoCircle, BsQuestionCircle } from "react-icons/bs";
@@ -112,6 +115,7 @@ export const Icons = {
   mongodb: SiMongodb,
   mui: SiMui,
   mysql: SiMysql,
+  postgresql: SiPostgresql,
   nestjs: SiNestjs,
   netlify: SiNetlify,
   nextjs: SiNextdotjs,
@@ -122,10 +126,13 @@ export const Icons = {
   tailwindcss: SiTailwindcss,
   typescript: SiTypescript,
   gmail: SiGmail,
+  email: SiMinutemailer,
   twitter: SiTwitter,
   linkedin: SiLinkedin,
   userFill: BiSolidUser,
   work: HiBriefcase,
+  fiverr: TbBrandFiverr,
+  upwork: SiUpwork,
   gitHub: ({ ...props }: LucideProps) => (
     <svg
       aria-hidden="true"
